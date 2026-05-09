@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# IDE
+.idea/
+*.iml
+
+# 实验数据 (原始数据集)
+Semi_Centroid_Clustering/census+income/
+Semi_Centroid_Clustering/diabetes/
+Semi_Centroid_Clustering/iris/
+Semi_Centroid_Clustering/pimaDiabetes.csv
+
+# 实验结果 (CSV 输出)
+*.csv
+
+# 实验结果 (图表目录)
+Semi_Centroid_Clustering/Adults_Plots/
+Semi_Centroid_Clustering/Adults_Plots_1/
+Semi_Centroid_Clustering/Adults_Plots_1_pdf/
+Semi_Centroid_Clustering/Adults_Plots_2_pdf/
+Semi_Centroid_Clustering/Adults_Result/
+Semi_Centroid_Clustering/Diabetes_Plots/
+Semi_Centroid_Clustering/Diabetes_Result/
+Semi_Centroid_Clustering/Iris_Plots/
+Semi_Centroid_Clustering/Iris_Plots_1/
+Semi_Centroid_Clustering/Iris_Plots_2_pdf/
+Semi_Centroid_Clustering/Iris_Results/
+Semi_Centroid_Clustering/Iris_Results_1/
+Semi_Centroid_Clustering/pima_Diabetes_Plots/
+Semi_Centroid_Clustering/pima_Diabetes_Plots_pdf/
+Semi_Centroid_Clustering/pima_Diabetes_Plots_final_pdf/
+Semi_Centroid_Clustering/pima_Diabetes_Result/
+
+# 压缩包
+*.zip
+
+# 其他
+"Uploaded Code"/
